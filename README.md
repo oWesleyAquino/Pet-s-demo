@@ -144,3 +144,8 @@ Comando após build: `node scripts/aprovar-local.mjs`. URL: http://127.0.0.1:430
 ## Publicação aprovada · 2026-11-26
 
 Aprovação visual individual informada pelo usuário na Fase 04. Publicar como demonstração/conceito, mantendo as limitações documentadas. Safari real, dispositivos físicos, leitores de tela, métricas de campo e direitos de ativos continuam pendentes de conferência. Não há confirmação de integração operacional ou resultados comerciais.
+
+<!-- ENTREGA-FASE04 -->
+## Entrega da Fase 04 · 2026-11-26
+
+Código aprovado visualmente e validado localmente. Produção continua protegida; acesso público e smoke remoto pendentes da autorização específica de proteção Vercel. [Case atualizado, capturas e limites](docs/2026-11-26%20-%20Publicacao%20e%20evidencias.md). Os registros de pendência datados da Fase 03 abaixo/acima são históricos, anteriores ao aceite informado na Fase 04.
