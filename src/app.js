@@ -13,7 +13,7 @@ const serviceBy=id=>services.find(s=>s.id===id);
 const myPets=()=>state.pets.filter(p=>p.clientId==='c1');
 const myBookings=()=>state.bookings.filter(b=>b.clientId==='c1');
 const photo=p=>`<img class="avatar" src="${esc(p?.photo||'public/assets/dog-yellow.svg')}" alt="Ilustração de ${esc(p?.name||'pet')}">`;
-const logo=()=>`<a href="#/" class="brand" aria-label="${esc(brand.name)} — início"><span class="brand-symbol"><img src="public/assets/marca-referencia.png" alt=""></span><span><strong>${esc(brand.name)}</strong><small>${esc(brand.tagline)}</small></span></a>`;
+const logo=()=>`<a href="#/" class="brand" title="Página inicial"><span class="brand-symbol"><img src="public/assets/marca-referencia.png" alt=""></span><span><strong>${esc(brand.name)}</strong><small>${esc(brand.tagline)}</small></span></a>`;
 function toast(msg){document.querySelector('#toast').textContent=msg;document.querySelector('#toast').classList.add('show');clearTimeout(toast.timer);toast.timer=setTimeout(()=>document.querySelector('#toast').classList.remove('show'),4500);}
 function persist(){if(!save(state))toast('Não foi possível salvar no navegador. Exporte os dados antes de sair.');}
 function openModal(title,content){if(!modal.open)lastFocus=document.activeElement;modal.innerHTML=`<header class="modal-head"><h2 id="modal-title">${title}</h2>${button(icon('close'),'close','icon-btn','aria-label="Fechar janela"')}</header>${content}`;enhanceForms(modal);modal.showModal();document.body.style.overflow='hidden';}
