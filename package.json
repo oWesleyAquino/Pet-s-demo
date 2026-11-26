@@ -1,6 +1,6 @@
 {
   "name": "pets-demo", "version": "1.0.0", "private": true, "type": "module",
   "description": "Protótipo demonstrativo de atendimento e gestão para pet shops",
-  "scripts": { "dev": "node scripts/serve.mjs", "build": "node scripts/build.mjs", "start": "node scripts/serve.mjs dist", "test": "node --test tests/*.test.mjs", "check": "node --check src/app.js && node --check src/domain.js && node --check src/store.js && node --check src/config.js" },
+  "scripts": { "dev": "node scripts/serve.mjs", "build": "node scripts/build.mjs", "start": "node scripts/serve.mjs dist", "test": "node --test tests/*.test.mjs", "check": "node --check src/app.js && node --check src/domain.js && node --check src/store.js && node --check src/config.js && node --check src/ui.js && node --check src/accessibility.js" },
   "engines": { "node": ">=20" }
 }

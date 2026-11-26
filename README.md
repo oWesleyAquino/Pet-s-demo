@@ -1,30 +1,25 @@
 # Pet’s — Pet Shop • Creche • Hotel
 
-Versão **1.0.4** · Projeto de portfólio front-end de Wesley Aquino, Designer Full Stack.
-
-[Experimentar a demo na Vercel](https://petshop-demo-puce.vercel.app/)
+Versão **1.0.0** · Protótipo demonstrativo independente · Wesley Aquino, Designer Full Stack.
 
 Aplicação web responsiva para apresentar uma experiência de atendimento pet: cliente solicita serviços pelo celular; administração acompanha agenda, cadastros, estadias e financeiro no desktop. As duas áreas funcionam também no outro formato de tela.
 
 **Status:** front-end funcional, sem backend, sem autenticação real e sem sincronização entre dispositivos. Use somente dados fictícios. Não representa contratação ou aprovação de um pet shop.
 
-## Rodar localmente
+## Executar no VS Code
 
-Com Node.js 20 ou superior, abra o terminal na raiz do projeto e execute:
+1. Instale Node.js 20 ou superior.
+2. Extraia o ZIP em uma pasta como `C:\Dev\pets-demo`.
+3. Abra essa pasta no VS Code e o terminal integrado.
+4. Execute:
 
 ```bash
 npm run dev
 ```
 
-Abra http://localhost:5173. O projeto usa HTML semântico, CSS e módulos JavaScript nativos, sem dependências externas de JavaScript.
+Abra `http://localhost:5173`. Não abra `index.html` por duplo clique: os módulos JavaScript precisam de um servidor HTTP.
 
-```bash
-npm run check
-npm test
-npm run build
-```
-
-O build estático é gerado em `dist/`.
+Não há dependências externas de JavaScript para instalar. O projeto utiliza HTML semântico, CSS e módulos JavaScript nativos para simplificar execução e personalização desta primeira versão. É uma decisão diferente da stack preferencial Next.js/TypeScript; uma migração pode reutilizar as regras de domínio e o design system.
 
 ## Acessos demonstrativos
 
@@ -39,7 +34,7 @@ Login **simulado** por perfil. Não é controle de acesso de produção. Todo o 
 
 ## Funcionalidades
 
-**Cliente:** início com próximos cuidados, cadastro/edição de pets e foto local, agendamento de múltiplos serviços em quatro passos, validação de disponibilidade, consulta e cancelamento de solicitações, perfil do tutor, mural de fotos e acompanhamento do atendimento.
+**Cliente:** início com próximos cuidados, cadastro/edição de pets e foto local, agendamento em quatro passos, validação de disponibilidade, consulta e cancelamento de solicitações, perfil do tutor e diário de creche/hospedagem.
 
 **Administração:** indicadores, agenda diária/semanal, filtros de data/status, criação e reagendamento de atendimento, confirmação/início/conclusão, cadastro de clientes/pets, capacidade de creche/hotel, publicação de diário com foto local, receitas/despesas, pagamentos parciais, formas de pagamento, exportação CSV/JSON e restauração dos dados iniciais.
 
@@ -137,3 +132,15 @@ Exige backend com banco de dados, autenticação e autorização no servidor, se
 - Projeto: Wesley Aquino — Designer Full Stack em transição para Front-end.
 
 Não há métricas de conversão ou resultados comerciais comprovados associados ao protótipo.
+
+
+## QA final e execução independente · 2026-11-25
+
+[Case, execução e checklist de publicação](docs/2026-11-25%20-%20Case%20e%20aprovacao.md).
+
+Comando após build: `node scripts/aprovar-local.mjs`. URL: http://127.0.0.1:4308/ . Cada aplicação tem aprovação separada; os resultados de Chromium, Firefox e WebKit estão no relatório da Fase 03. WebKit não equivale a Safari real. Publicação permanece pendente.
+
+
+## Publicação aprovada · 2026-11-26
+
+Aprovação visual individual informada pelo usuário na Fase 04. Publicar como demonstração/conceito, mantendo as limitações documentadas. Safari real, dispositivos físicos, leitores de tela, métricas de campo e direitos de ativos continuam pendentes de conferência. Não há confirmação de integração operacional ou resultados comerciais.

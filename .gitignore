@@ -2,3 +2,14 @@ dist/
 node_modules/
 .DS_Store
 .env*
+
+node_modules/
+.next/
+dist/
+out/
+.vercel/
+.env*
+test-results/
+playwright-report/
+*.log
+*.tsbuildinfo
